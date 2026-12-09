@@ -1,20 +1,20 @@
 {
-  "name": "janitor_rs",
-  "package": "janitor-rs",
-  "version": "1.0.0",
-  "title": "مكتبة janitor_rs — مكتبة janitor_rs للغة APL للغة APL",
-  "description": "مكتبة janitor_rs للغة APL. كلمات عربية للغة APL تلف حزمة janitor_rs.",
-  "entry": "janitor_rs_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "janitor-rs"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "janitor_rs"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-janitor_rs"
+ "name": "janitor_rs",
+ "package": "janitor-rs",
+ "version": "1.0.0",
+ "title": "مكتبة janitor_rs للغة APL",
+ "description": "مكتبة janitor_rs للغة APL. كلمات عربية للغة APL تلف حزمة janitor_rs.",
+ "entry": "janitor_rs_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "janitor-rs"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "janitor_rs"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-janitor_rs"
 }
