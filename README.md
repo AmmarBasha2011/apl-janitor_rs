@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة janitor_rs للغة APL
 
 مكتبة janitor_rs للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `janitor_rs`.
